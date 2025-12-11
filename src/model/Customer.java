@@ -5,12 +5,12 @@ public class Customer {
     private String email;
     private String address;
     private double salary;
-    private int id;
+    private String id;
 
     public Customer() {
     }
 
-    public Customer(String name, String email, String address, double salary, int id) {
+    public Customer(String name, String email, String address, double salary, String id) {
         this.name = name;
         this.email = email;
         this.address = address;
@@ -50,11 +50,22 @@ public class Customer {
         this.salary = salary;
     }
 
-    public int getId() {
+    public String getId() {
         return id;
     }
 
-    public void setId(int id) {
+    public void setId(String id) {
         this.id = id;
+    }
+
+    @Override
+    public String toString() {
+        return "Customer{" +
+                "name='" + name + '\'' +
+                ", email='" + email + '\'' +
+                ", address='" + address + '\'' +
+                ", salary=" + salary +
+                ", id=" + id +
+                '}';
     }
 }
